@@ -1,14 +1,14 @@
 SOCCER SQUAD - press facts
 
-Developer: Amarcode Studios (Riccardo Di Nuzzo)
+Developer: Amarcode Studios
 Publisher: Amarcode Studios
 Release date: 14 January 2027
 Platforms: Windows 10/11, Linux and SteamOS (Steam)
 Price: $9.99 / £8.19 / 9,69€, with 15% off in launch week
 Genre: Football: match action and club management
-Modes: Single-player career; a match with a Steam friend
-Controls: One button; full controller support
-Language: English
+Modes: Single-player career; local co-op and versus on one PC; online co-op and versus with a Steam friend; five-a-side
+Controls: One button; full controller support; keyboard
+Languages: English, French, Italian, German, Spanish (Spain) and Portuguese (Brazil)
 Steam: https://store.steampowered.com/app/2838580/Soccer_Squad/
 Press contact: Through the Steam page and its Community Hub: https://steamcommunity.com/app/2838580
 
@@ -19,7 +19,8 @@ You pick the squad, set the tactics and buy and sell on the transfer market. The
 
 - One button. Hold it to trap the ball, tap it to shoot, let go later to pass where the stick points.
 - The ball is never glued to your foot. Every touch is a real touch, and every shot goes where you aim it, within your player's skill.
-- Every skill shows on the pitch. Pace, stamina, passing, shooting, tackling, keeping, height and agility all change how a man plays.
+- Every player is his own man, drawn at his own height and build and playing to his own pace, stamina, passing, shooting, tackling, keeping and agility.
 - Real football. Offside, fouls and cards, corners, throw-ins, injuries and substitutions.
-- A career to run. Four divisions, promotion and relegation, your country's cup and your confederation's cup, players who grow, age and ask for new contracts, training, morale and finances.
-- Play a Friend. Invite a Steam friend to a match.
+- A career to run. Four divisions, promotion and relegation, and a season of fixtures week by week; your country's cup, and your confederation's cup for the clubs that finish on top; players who grow, age, ask for new contracts and move between clubs around you; training, morale, finances, club records and your own managerial assessment.
+- Five-a-side. Split your squad into two fives and play on an indoor court: no offside, no slide tackles, the keeper rolling it out. A quick game on the practice pitch, alone or with a friend.
+- Play with friends. Bring a friend to the sofa with a second pad or the keyboard and play your season's matches side by side, the practice drills together, or a five-a-side with or against each other. Online, invite a Steam friend into your career to play your matches on your side, or take him on.
