@@ -6,9 +6,9 @@ Release date: 14 January 2027
 Platforms: Windows 10/11, Linux and SteamOS (Steam)
 Price: $9.99 / £8.19 / 9,69€, with 15% off in launch week
 Genre: Football: match action and club management
-Modes: Single-player career; local co-op and versus on one PC; online co-op and versus with a Steam friend; five-a-side
+Modes: Single-player career; local co-op and versus on one PC; online co-op and versus with a Steam friend; Quick Match; Street Football (five a side)
 Controls: One button; full controller support; keyboard
-Languages: English, French, Italian, German, Spanish (Spain) and Portuguese (Brazil)
+Languages: English, French, Italian, German, Spanish (Spain), Portuguese (Brazil), Japanese, Korean, Simplified Chinese and Traditional Chinese
 Steam: https://store.steampowered.com/app/2838580/Soccer_Squad/
 Press contact: Through the Steam page and its Community Hub: https://steamcommunity.com/app/2838580
 
@@ -22,5 +22,7 @@ You pick the squad, set the tactics and buy and sell on the transfer market. The
 - Every player is his own man, drawn at his own height and build and playing to his own pace, stamina, passing, shooting, tackling, keeping and agility.
 - Real football. Offside, fouls and cards, corners, throw-ins, injuries and substitutions.
 - A career to run. Four divisions, promotion and relegation, and a season of fixtures week by week; your country's cup, and your confederation's cup for the clubs that finish on top; players who grow, age, ask for new contracts and move between clubs around you; training, morale, finances, club records and your own managerial assessment.
-- Five-a-side. Split your squad into two fives and play on an indoor court: no offside, no slide tackles, the keeper rolling it out. A quick game on the practice pitch, alone or with a friend.
-- Play with friends. Bring a friend to the sofa with a second pad or the keyboard and play your season's matches side by side, the practice drills together, or a five-a-side with or against each other. Online, invite a Steam friend into your career to play your matches on your side, or take him on.
+- Quick Match. Straight from the first menu, with no career to start: two even sides, eleven a side or Street Football, alone or with a second player beside or against you.
+- Street Football. Five a side on a small pitch with boards all round: the ball bounces back off them and play never stops but for a goal. No offside, no slide tackles, the keeper rolling it out.
+- Three ways to see it. The classic view from above, or two views from behind your own player: one facing the goal you attack, one that turns with him.
+- Play with friends. Bring a friend to the sofa with a second pad or the keyboard and play your season's matches side by side, the practice drills together, or Street Football with or against each other. Online, invite a Steam friend into your career to play your matches on your side, or take him on.
