@@ -14,7 +14,8 @@ Press contact: Through the Steam page and its Community Hub: https://steamcommun
 
 You are the player-manager. Pick the squad, set the tactics and work the transfer market, then walk onto the pitch as one of your own players and play the match. Football in the spirit of the early '90s: raw, simple, one button.
 
-Soccer Squad is inspired by the football games of the early '90s, raw and simple as they were: one button, a ball you have to keep at your feet, and a club to run between matches.
+Soccer Squad is inspired by Kick Off and Player Manager, Dino Dini's football games of the early '90s, raw and simple as they were: one button, a ball you have to keep at your feet, and a club to run between matches. It is an independent game, not affiliated with or endorsed by them.
+The ball is not glued to the players' feet. It moves by its own physics, and keeping it, passing it and shooting it well is a skill that comes with practice.
 You pick the squad, set the tactics and buy and sell on the transfer market. Then you walk onto the pitch as one of your own players and play the match, while the other twenty-one play around you.
 
 - One button. Hold it to trap the ball, tap it to shoot, let go later to pass where the stick points.
